@@ -1,0 +1,8 @@
+Package: com.srmenu.tweak
+Name: SRMenu
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Description: StandRise menu
+Maintainer: you
+Author: you
+Section: Tweaks
